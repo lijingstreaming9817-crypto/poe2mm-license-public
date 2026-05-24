@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "generated_at": "2026-05-24T04:36:59Z",
+  "expires_at": "2026-05-25T04:36:59Z",
+  "allowed_key_hashes": [
+    {
+      "hash": "sha256_066ec23468f52e3b4181347b32cff335efeead77d6c1d55338c587782f51a45a",
+      "license_mode": "internal_beta",
+      "active_source_limit": 5,
+      "scan_delay_seconds": 5,
+      "note": "internal-beta-wave-1"
+    },
+    {
+      "hash": "sha256_b68c50ab1c2aa204363fd7e2f1fd119bb06b41eefee40f6a1d6363c83cabd494",
+      "license_mode": "internal_beta",
+      "active_source_limit": 5,
+      "scan_delay_seconds": 5,
+      "note": "internal-beta-wave-1"
+    },
+    {
+      "hash": "sha256_6a4c288ba8324083036b62461e22d8b6d472b7ab3210d53c8d54b2d152efb397",
+      "license_mode": "internal_beta",
+      "active_source_limit": 5,
+      "scan_delay_seconds": 5,
+      "note": "internal-beta-wave-1"
+    }
+  ],
+  "revoked_key_hashes": []
+}
